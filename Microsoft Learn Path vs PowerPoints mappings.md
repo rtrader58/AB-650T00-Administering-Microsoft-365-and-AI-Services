@@ -10,6 +10,11 @@ Module 3: Keep a Microsoft 365 tenant resilient and healthy - https://learn.micr
 Module 4: Configure Exchange Online and Microsoft Teams workloads - https://learn.microsoft.com/en-us/training/modules/configure-exchange-teams/ <br>
 Module 5: Govern SharePoint and OneDrive for Microsoft Copilot - https://learn.microsoft.com/en-us/training/modules/govern-sharepoint-onedrive-copilot/ <br>
 
+## Learning Path 1 Labs: Configure and manage Microsoft 365 tenants and workloads (~110 Minutes)
+
+Lab 01 – Operate the Microsoft 365 tenant (40 Minutes) <br>
+Lab 02 – Enable collaboration and govern its content (~70 Minutes) <br>
+
 ## Learning Path 2: Govern and secure Microsoft 365 tenants and workloads - https://learn.microsoft.com/en-us/training/paths/govern-secure-microsoft-365-tenants-workloads/
 
 Module 1: Provision and govern identities in Microsoft Entra - https://learn.microsoft.com/en-us/training/modules/provision-govern-identities-entra/ <br>
@@ -17,6 +22,12 @@ Module 2: Implement authentication and access in Microsoft Entra - https://learn
 Module 3: Secure email and collaboration with Microsoft Defender for Office 365 - https://learn.microsoft.com/en-us/training/modules/secure-email-collaboration-defender-office365/ <br>
 Module 4: Protect information with Microsoft Purview information protection - https://learn.microsoft.com/en-us/training/modules/protect-information-purview/ <br>
 Module 5: Prevent data loss and govern the data lifecycle with Microsoft Purview - https://learn.microsoft.com/en-us/training/modules/prevent-data-loss-lifecycle-purview/ <br>
+
+# # Learnin Path 2 Labs: Govern and secure Microsoft 365 tenants and workloads (~195 Miuntes)
+
+Lab 3: Administer identities and delegated access (~40 Minutes) <br>
+Lab 4: Control sign-in and protect communications (~100 Minutes) <br>
+Lab 5: Protect and govern information (~55 Minutes) <br>
 
 ## Learning Path 3: Manage and secure Microsoft 365 AI services - https://learn.microsoft.com/en-us/training/paths/manage-secure-microsoft-365-ai-services/
 
