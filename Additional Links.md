@@ -1,8 +1,8 @@
-# AZ-900T00 - Introduction to Cloud Infrasturcture - Additional links<br>
+# AB-650T00 - Administering Microsoft 365 and AI Services - Additional links<br>
 
 Interface Technical Training - http://www.interfacett.com<br>
-AZ-900 Exam Objectives - https://learn.microsoft.com/en-us/certifications/exams/az-900/<br>
-AZ-900 Exam study guide - https://learn.microsoft.com/en-us/certifications/resources/study-guides/AZ-900<br>
+AB-650 Exam Objectives - https://learn.microsoft.com/en-us/credentials/certifications/ai-services-administrator-associate/?practice-assessment-type=certification <br>
+AB-650 Exam study guide - https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650 <br>
 Microsoft Azure Blog - https://azure.microsoft.com/en-us/blog/<br>
 Azure Forums - https://social.msdn.microsoft.com/Forums/en-US/home?category=windowsazureplatform<br>
 Azure Tuesdays with Corey - https://learn.microsoft.com/en-us/shows/tuesdays-with-corey/<br>
