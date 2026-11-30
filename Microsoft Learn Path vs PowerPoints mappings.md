@@ -12,8 +12,8 @@ Module 5: Govern SharePoint and OneDrive for Microsoft Copilot - https://learn.m
 
 ## Learning Path 1 Labs: Configure and manage Microsoft 365 tenants and workloads (~110 Minutes)
 
-Lab 01 – Operate the Microsoft 365 tenant (40 Minutes) <br>
-Lab 02 – Enable collaboration and govern its content (~70 Minutes) <br>
+Lab 01: Operate the Microsoft 365 tenant (40 Minutes) <br>
+Lab 02: Enable collaboration and govern its content (~70 Minutes) <br>
 
 ## Learning Path 2: Govern and secure Microsoft 365 tenants and workloads - https://learn.microsoft.com/en-us/training/paths/govern-secure-microsoft-365-tenants-workloads/
 
