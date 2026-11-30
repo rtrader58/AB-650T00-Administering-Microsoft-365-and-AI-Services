@@ -10,7 +10,7 @@
 
 ### Exercise 3: Grant, use, and observe Cowork (~30 Minutes)
 
-## Lab 7: Govern agents and operate AI services
+## Lab 7: Govern agents and operate AI services (~85 Minutes)
 
 ### Exercise 1: Establish agent identity and access (~30 Minutes)
 

@@ -5,26 +5,26 @@
 ## Lab 01 – Operate the Microsoft 365 tenant (40 Minutes)
 
 ### Exercise 1 – Establish the organization baseline (~10 Minutes)
-Task 1: Set the organization profile
-Step 1: Your credentials are located in the Resources dropdown tab
-Step 5: Use the Admin credentials are located in the Resources dropdown tab
+Task 1: Set the organization profile <br>
+Step 1: Your credentials are located in the Resources dropdown tab <br>
+Step 5: Use the Admin credentials are located in the Resources dropdown tab <br>
 
-Task 3: Diagnose a DNS record set (practice case) (Do not make any changes)
-Choose Add a domain - do not add the domain at the end
+Task 3: Diagnose a DNS record set (practice case) (Do not make any changes) <br>
+Choose Add a domain - do not add the domain at the end <br>
 
 ### Exercise 2: Assign and troubleshoot service entitlements (~15 Minutes)
-No Errata
+No Errata <br>
 
 ### Exercise 3: Investigate health, connectivity, and recovery readiness (~15 Minutes)
-Task 2: Run the network connectivity test from two clients
-If prompted download and install .NET10.0
-Step 9: if reuired log into Sea-Dev2 > Browse to Admin Center - use the authentication app to continue 
+Task 2: Run the network connectivity test from two clients <br>
+If prompted download and install .NET10.0 <br>
+Step 9: if reuired log into Sea-Dev2 > Browse to Admin Center - use the authentication app to continue  <br>
 
 ## Lab 02 – Enable collaboration and govern its content (~70 Minutes)
 
 ### Exercise 1: Deliver a working collaboration space (~35 Minutes)
-Task 1: Create a shared mailbox and delegate Full Access and Send As
-Step 8: Diego's password is under the Resources tab as User Password
+Task 1: Create a shared mailbox and delegate Full Access and Send As <br>
+Step 8: Diego's password is under the Resources tab as User Password <br>
 
 ### Exercise 2: Correct exposure and verify discovery (~35 Minutes)
 

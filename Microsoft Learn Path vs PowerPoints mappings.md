@@ -23,7 +23,7 @@ Module 3: Secure email and collaboration with Microsoft Defender for Office 365 
 Module 4: Protect information with Microsoft Purview information protection - https://learn.microsoft.com/en-us/training/modules/protect-information-purview/ <br>
 Module 5: Prevent data loss and govern the data lifecycle with Microsoft Purview - https://learn.microsoft.com/en-us/training/modules/prevent-data-loss-lifecycle-purview/ <br>
 
-# # Learnin Path 2 Labs: Govern and secure Microsoft 365 tenants and workloads (~195 Miuntes)
+## Learnin Path 2 Labs: Govern and secure Microsoft 365 tenants and workloads (~195 Miuntes)
 
 Lab 3: Administer identities and delegated access (~40 Minutes) <br>
 Lab 4: Control sign-in and protect communications (~100 Minutes) <br>
@@ -38,3 +38,8 @@ Module 4: Curate and control agents with the Agent Registry and Agent 365 tools 
 Module 5: Monitor and manage agents with Microsoft Agent 365 - https://learn.microsoft.com/en-us/training/modules/agent-365-monitor-manage/ <br>
 Module 6: Govern agents using Agent 365 - https://learn.microsoft.com/en-us/training/modules/agent-365-govern/ <br>
 Module 7: Monitor and optimize Microsoft 365 AI services - https://learn.microsoft.com/en-us/training/modules/monitor-optimize-m365-ai-services/ <br>
+
+## Learning Path 3 Labs: Manage and secure Microsoft 365 AI services
+
+Lab 6: Roll out and administer Copilot and Cowork (~60 Minutes) <br>
+Lab 7: Govern agents and operate AI services (~85 Minutes) <br>
