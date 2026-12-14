@@ -58,11 +58,12 @@ Step 1: Paste into the ISE then run <br>
 Step 3: Paste into the ISE then run <br>
 
 Task 4: Run a safe negative test <br>
-Step 1: Paste into the ISE then run > If you get an error on line 14 you need to add a return in front of $negativeResults so it is on its own line<br><br>
+Step 1: Paste into the ISE then run > If you get an error on line 14 you need to add a return in front of $negativeResults so it is on its own line<br>
 
-Task 5: Create a mail contact and a guest user
+Task 5: Create a mail contact and a guest user<br>
+Step 6: The Fabrikam.com email does not work. Use student.com instesd <br>
 
 ### Exercise 2: Delegate an administrative task
-No Errata
+No Errata<br>
 
 # NOTE: ENSURE YOU SELECT SAVE WHEN YOU FINISH THE SELECTED LABS EACH DAY
